@@ -8,7 +8,7 @@ class exception1
             System.out.println("You are not eligible for voting ");
 
         }
-        System.out.println("You are eligible");
+        System.out.println("You  are eligible");
 
     }
     public static void main(String args[])
